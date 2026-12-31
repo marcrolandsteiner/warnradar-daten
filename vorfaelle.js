@@ -18,7 +18,7 @@
    vorher  true = Angriff vor November, aber weiterhin wichtig
    ===================================================================== */
 window.CYBER = {
-  stand: "2026-12-31",
+  stand: "2026-12-30",
   faelle: [
 
   /* ---------------- Schweiz ---------------- */
